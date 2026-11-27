@@ -1,0 +1,175 @@
+#EXTM3U
+#EXTINF:0,MAX Sport 1 HD | FHD (1920x1080)
+http://91.146.94.234:10001/play/max-sport-1
+#EXTINF:0,MAX Sport 2 HD | FHD (1920x1080)
+http://91.146.94.234:10001/play/max-sport-2
+#EXTINF:0,MAX Sport 4 HD | FHD (1920x1080)
+http://91.146.94.234:10001/play/max-sport-4
+#EXTINF:0,Rai 1 4K | 4K UHD (3840x2160)
+http://91.146.94.234:10001/play/a131
+#EXTINF:0,Rai 1 HD | FHD (1920x1080)
+http://91.146.94.234:10001/play/a08y
+#EXTINF:0,TVP 1 HD | FHD (1920x1080)
+http://91.146.94.234:10001/play/a09e
+#EXTINF:0,TVP 1 HD (au) | FHD (1920x1080)
+http://91.146.94.234:10001/play/a0c2
+#EXTINF:0,TÄ°CARÄ° beIN SPORTS 1
+http://91.146.94.234:10001/play/a0fv
+#EXTINF:0,TÄ°CARÄ° beIN SPORTS 3
+http://91.146.94.234:10001/play/a0fx
+#EXTINF:0,beIN SPORTS 1
+http://91.146.94.234:10001/play/a0fu
+#EXTINF:0,beIN SPORTS 3
+http://91.146.94.234:10001/play/a0fw
+#EXTINF:0,68-LIGA 1 MAX HD | FHD (1920x1080)
+http://8.243.126.131:8000/play/a063/index.m3u8
+#EXTINF:0,367 - 40.1 BEIN SPORT | HD (1280x720)
+http://205.235.6.29:8000/play/a0ws/index.m3u8
+#EXTINF:0,SONY MAX | SD (720x576)
+http://103.157.248.140:8000/play/a01l/index.m3u8
+#EXTINF:0,BANDA MAX | FHD (1920x1080)
+http://190.61.47.54:8000/play/a02b/index.m3u8
+#EXTINF:0,Banda Max MXV | FHD (1920x1080)
+http://200.59.188.3:8000/play/a16r
+#EXTINF:0,Bein sports x Ã± | FHD (1920x1080)
+http://200.59.188.3:8000/play/a0cm
+#EXTINF:0,Sports Max MXV | SD (854x480)
+http://200.59.188.3:8000/play/a16i
+#EXTINF:0,&T.08 - LIGA 1 MAX | FHD (1920x1080)
+http://38.137.192.250:8000/play/a0c5
+#EXTINF:0,*Liga 1 Max - Ficom | FHD (1920x1080)
+http://38.137.192.250:8000/play/a0cw
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://38.137.192.250:8000/play/a0cf
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://177.10.184.193:8000/play/a0h5/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://38.224.231.47:8000/play/a06a/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://38.210.3.64:8090/play/a0nv/index.m3u8
+#EXTINF:0,DEPORTES TVC (BANDA MAX) | HD (1280x720)
+http://38.188.186.47:4000/play/a00d/index.m3u8
+#EXTINF:0,PX SPORT TV | SD (544x480)
+http://38.188.186.47:4000/play/a01g/index.m3u8
+#EXTINF:0,L1 MAX
+http://199.188.103.176:8000/play/a0fo/index.m3u8
+#EXTINF:0,1118. LIGA 1 MAX | FHD (1920x1080)
+http://38.199.4.105:9999/play/1118/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://38.199.4.105:9999/play/a0qm/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://38.199.4.105:9999/play/a10o/index.m3u8
+#EXTINF:0,Banda Max | HD (1280x720)
+http://187.245.231.226:8000/play/a0v1/index.m3u8
+#EXTINF:0,Power Max Radio TV | HD (1280x720)
+https://videostream.shockmedia.com.ar:19360/radio1045/radio1045.m3u8
+#EXTINF:0,eSports Max TV | FHD (1920x1080)
+http://vcpar.myplaytv.com/esportsmax/live/playlist.m3u8
+#EXTINF:0,Antena 1 (720p) [Not 24/7] | Low (640x360)
+https://live1ag.antenaplay.ro/live_a1ro/live_a1ro.m3u8
+#EXTINF:0,Max & Ruby | Low (640x360)
+http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/62fb6a4feb32e8000708f4d0/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=2c7b17f0-35fc-11ef-a031-2b5d494037a2&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=ef7abed0-920d-4c83-92ed-2a600f6fc6d8
+#EXTINF:0,RTS 2 (720p) | HD (1280x720)
+http://69.64.57.208/rts2/playlist.m3u8
+#EXTINF:0,Bein Sport U (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=2876
+#EXTINF:0,beIN Sports U (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=59426
+#EXTINF:0,Bein Sports Ã‘ (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=2872
+#EXTINF:0,Bein Sports Ã‘ (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=59788
+#EXTINF:0,TV MAX 9 (1080) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=3261
+#EXTINF:0,tv Max 9 (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=1264
+#EXTINF:0,TV Max(1080) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=53630
+#EXTINF:0,Bein La Liga 1 (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=4781
+#EXTINF:0,beIN Sports (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=59978
+#EXTINF:0,Bein USA HD | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=1604
+#EXTINF:0,beIN Sports U (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=59977
+#EXTINF:0,beIN Sports USA (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=59980
+#EXTINF:0,Cinemax 5 Star Max (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=53891
+#EXTINF:0,Action Max (1080) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=59955
+#EXTINF:0,Cinemax Action Max (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=53890
+#EXTINF:0,CDN Sport MAX (720) | HD (1280x720)
+http://tvpremiumhd.club/lista-gratuita/153019/tv/live.php?id=35792
+#EXTINF:0,CANAL 42 BANDA MAX | HD (1280x720)
+http://45.5.118.152:8000/play/a08k/index.m3u8
+#EXTINF:0,Max Prime | SD (720x480)
+http://45.232.210.1:18000/play/a08h/index.m3u8
+#EXTINF:0,SONY MAX 2 - Rs 2.00 | SD (720x576)
+http://58.147.140.106:4000/play/a0iq/index.m3u8
+#EXTINF:0,SONY MAX -TATA | SD (720x576)
+http://58.147.140.106:4000/play/a0gh/index.m3u8
+#EXTINF:0,SONY MAX HD - Rs 19.00
+http://58.147.140.106:4000/play/a0dz/index.m3u8
+#EXTINF:0,BEIN SPORT | FHD (1920x1080)
+http://190.83.9.222:8000/play/ca129/index.m3u8
+#EXTINF:0,ANTENA 1 HD
+http://bestavb.maria-db.co:8000/play/a005
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://190.60.52.28:5001/play/a0gt/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://138.204.12.14:40000/play/a0qr/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://45.173.12.70:8000/play/a0db/index.m3u8
+#EXTINF:0,TV MAX | FHD (1920x1080)
+http://181.78.8.199:8000/play/a0ij/index.m3u8
+#EXTINF:0,BANDA MAX | FHD (1920x1080)
+http://190.61.114.186:8000/play/a01r/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://38.44.109.41:8003/play/a0h5/index.m3u8
+#EXTINF:0,Liga1 MAX | FHD (1920x1080)
+http://217.26.190.76:8888/play/a0j4/index.m3u8
+#EXTINF:0,beIN SPORT EXTRA ESPANOL | HD (1280x720)
+http://168.228.44.241:9997/play/a06q/index.m3u8
+#EXTINF:0,Bein Sports Xtra ðŸ›¡ï¸ | SD (1024x576)
+https://bein-esp-klowdtv.amagi.tv/playlist.m3u8
+#EXTINF:0,Max Sport 1 _CNN | SD (720x576)
+http://79.124.21.250:8199/play/MaxSport1/index.m3u8
+#EXTINF:0,NPO1 HD | FHD (1920x1080)
+http://185.207.34.31:8000/play/21029/index.m3u8
+#EXTINF:0,Rai 1 HD | FHD (1920x1080)
+http://185.207.34.31:8000/play/a00g/index.m3u8
+#EXTINF:0,L1 MAX * | FHD (1920x1080)
+http://190.117.20.37:8000/play/a0gt/index.m3u8
+#EXTINF:0,LIGA 1 MAX | FHD (1920x1080)
+http://190.117.20.37:8000/play/a08c/index.m3u8
+#EXTINF:0,L1 MAX * | FHD (1920x1080)
+http://190.117.20.39:8000/play/a0gt/index.m3u8
+#EXTINF:0,LIGA 1 MAX | FHD (1920x1080)
+http://190.117.20.39:8000/play/a08c/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://45.173.201.51:4000/play/a0kk/index.m3u8
+#EXTINF:0,BANDA MAX | FHD (1920x1080)
+http://45.186.106.207:8000/play/a08a/index.m3u8
+#EXTINF:0,SONY MAX - Rs 19.00 | SD (720x576)
+http://66.102.120.10:8000/play/a03l/index.m3u8
+#EXTINF:0,SONY MAX HD | FHD (1920x1080)
+http://66.102.120.10:8000/play/a03n/index.m3u8
+#EXTINF:0,L1 MAX | FHD (1920x1080)
+http://190.108.83.69:8000/play/a083/index.m3u8
+#EXTINF:0,Sport TV+ HD PT | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/31590/index.m3u8
+#EXTINF:0,beIN Sports Max 2 FHD TR | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/19063/index.m3u8
+#EXTINF:0,beIN Sports Max 1 FHD TR | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/19062/index.m3u8
+#EXTINF:0,beIN Sports Haber HD TR | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/19064/index.m3u8
+#EXTINF:0,beIN Sports Max 2 HD TR | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/19066/index.m3u8
+#EXTINF:0,Sport TV HD AZ | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/31926/index.m3u8
+#EXTINF:0,XY Max HD | HD (1280x720)
+http://k3bm2y0q.otttv.pw/iptv/6AWQSATDFNWHC8/6286/index.m3u8
